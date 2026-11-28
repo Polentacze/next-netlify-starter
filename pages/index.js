@@ -930,7 +930,7 @@ username && username.toUpperCase().replace(/\s/g, "").includes("(GHOUL)")
   src="/prehistoo-titlee.png" 
   alt="Prehistooio" 
   style={{ 
-    maxWidth: '400px', 
+    maxWidth: '600px', 
     width: '80%', 
     height: 'auto', 
     marginBottom: '0.5rem' 
