@@ -22,7 +22,7 @@ useEffect(() => {
   const preloadCephalaspis = new Image();
   preloadCephalaspis.src = "/cephalaspis-swim.png";
 
-  const preloadCephalaspis = new Image();
+  const preloadPikaia = new Image();
   preloadPikaia.src = "/pikaia-swim.png";
 
   const swimTimer = setInterval(() => {
