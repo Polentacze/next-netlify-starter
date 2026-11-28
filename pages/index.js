@@ -31,6 +31,9 @@ useEffect(() => {
   const preloadDunkleosteus = new Image();
   preloadDunkleosteus.src = "/dunkleosteus-swim.png";
 
+  const preloadGhoul = new Image();
+  preloadGhoul.src = "/ghoul-swim.png";
+
   const swimTimer = setInterval(() => {
     setIsSwimFrame((prev) => !prev);
   }, 500);
@@ -779,6 +782,8 @@ src={
         ? "/stethacanthus-swim.png"
         : isSwimFrame && evoTiers[activeTierIndex]?.file === "/dunkleosteus.png"
         ? "/dunkleosteus-swim.png"
+        : isSwimFrame && evoTiers[activeTierIndex]?.file === "/ghoul.png"
+        ? "/ghoul-swim.png"
         : evoTiers[activeTierIndex]?.file
 }
   alt="fish"
