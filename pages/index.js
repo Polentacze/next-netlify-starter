@@ -772,7 +772,7 @@ src={
         ? "/cephalaspis-swim.png"
         : isSwimFrame && evoTiers[activeTierIndex]?.file === "/pikaia.png"
         ? "/pikaia-swim.png"
-        : isSwimFrame && evoTiers[activeTierIndex]?.file === "/Stethacanthus-altonensis.png"
+        : isSwimFrame && evoTiers[activeTierIndex]?.file === "/Stethacanthus-Altonensis.png"
         ? "/stethacanthus-swim.png"
         : evoTiers[activeTierIndex]?.file
 }
