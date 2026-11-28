@@ -29,7 +29,7 @@ useEffect(() => {
   preloadStethacanthus.src = "/stethacanthus-swim.png";
 
   const preloadDunkleosteus = new Image();
-  preloadDunkelosteus.src = "/dunkleosteus-swim.png";
+  preloadDunkleosteus.src = "/dunkleosteus-swim.png";
 
   const swimTimer = setInterval(() => {
     setIsSwimFrame((prev) => !prev);
