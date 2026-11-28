@@ -25,6 +25,9 @@ useEffect(() => {
   const preloadPikaia = new Image();
   preloadPikaia.src = "/pikaia-swim.png";
 
+  const preloadStethacanthus = new Image();
+  preloadStethacanthus.src = "/stethacanthus-swim.png";
+
   const swimTimer = setInterval(() => {
     setIsSwimFrame((prev) => !prev);
   }, 500);
@@ -769,6 +772,8 @@ src={
         ? "/cephalaspis-swim.png"
         : isSwimFrame && evoTiers[activeTierIndex]?.file === "/pikaia.png"
         ? "/pikaia-swim.png"
+        : isSwimFrame && evoTiers[activeTierIndex]?.file === "/Stethacanthus-altonensis.png"
+        ? "/stethacanthus-swim.png"
         : evoTiers[activeTierIndex]?.file
 }
   alt="fish"
