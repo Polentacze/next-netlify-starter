@@ -22,6 +22,9 @@ useEffect(() => {
   const preloadCephalaspis = new Image();
   preloadCephalaspis.src = "/cephalaspis-swim.png";
 
+  const preloadCephalaspis = new Image();
+  preloadPikaia.src = "/pikaia-swim.png";
+
   const swimTimer = setInterval(() => {
     setIsSwimFrame((prev) => !prev);
   }, 500);
@@ -764,6 +767,8 @@ src={
       ? "/sacabambaspis-swim.png"
       : isSwimFrame && evoTiers[activeTierIndex]?.file === "/cephalaspis.png"
         ? "/cephalaspis-swim.png"
+        : isSwimFrame && evoTiers[activeTierIndex]?.file === "/pikaia.png"
+        ? "/pikaia-swim.png"
         : evoTiers[activeTierIndex]?.file
 }
   alt="fish"
