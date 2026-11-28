@@ -770,8 +770,8 @@ src={
               <div style={{ width: '100%', position: 'relative', transform: 'rotate(' + playerRotation + 'deg)', transition: 'transform 0s linear', background: 'transparent', backgroundColor: 'transparent' }}>
 <img
 src={
-  username && username.toUpperCase().replace(/\s/g, "").includes("(GHOUL)")
-    ? "/ghoul.png"
+username && username.toUpperCase().replace(/\s/g, "").includes("(GHOUL)")
+  ? (isSwimFrame ? "/ghoul-swim.png" : "/ghoul.png")
     : isSwimFrame && evoTiers[activeTierIndex]?.file === "/sacabambaspis.png"
       ? "/sacabambaspis-swim.png"
       : isSwimFrame && evoTiers[activeTierIndex]?.file === "/cephalaspis.png"
