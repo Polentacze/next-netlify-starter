@@ -97,8 +97,7 @@ form button {
 }
 
 .player-fish-sprite {
-  will-change: transform;
-  backface-visibility: hidden;
+  display: block;
   width: 100%;
   height: auto;
 }
