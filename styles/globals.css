@@ -95,3 +95,10 @@ form button {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
   width: 220px;
 }
+
+.player-fish-sprite {
+  will-change: transform;
+  backface-visibility: hidden;
+  width: 100%;
+  height: auto;
+}
