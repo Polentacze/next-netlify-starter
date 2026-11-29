@@ -90,6 +90,7 @@ useEffect(() => {
   const [foodEatenCount, setFoodEatenCount] = useState(0)
   const [isBoosting, setIsBoosting] = useState(false)
   const [isAbilityActive, setIsAbilityActive] = useState(false)
+  const [isDunkAbilityActive, setIsDunkAbilityActive] = useState(false);
   const [abilityBoostsUsed, setAbilityBoostsUsed] = useState(0)
   const [clamMeats, setClamMeats] = useState([])
   const [isClanOpen, setIsClanOpen] = useState(false)
@@ -399,7 +400,7 @@ const handleKeyDown = (e) => {
       return;
     }
 
-    // apex 5 ability (dunkleosteus)
+    // apex 5 ability (not dunk)
     if (activeTierIndex === 2) {
       if (isAbilityActive) return;
       setIsAbilityActive(true);
@@ -408,16 +409,16 @@ const handleKeyDown = (e) => {
       return;
     }
 
-    // dunkleosteus ability 4 apex
+// dunkleosteus ability 4 apex
 if (activeTierIndex === 4) {
-  if (isAbilityActive) return;
-  setIsAbilityActive(true);
+  if (isDunkAbilityActive) return;
+  setIsDunkAbilityActive(true);
   setBoostBars((prev) => Math.max(0, prev - 1));
-  setTimeout(() => { setIsAbilityActive(false); }, 5000);
+  setTimeout(() => { setIsDunkAbilityActive(false); }, 5000);
   return;
 }
 
-    // apex 6 Ability (helicoprion buzzsaw)
+    // apex 5 Ability (helicoprion buzzsaw)
     if (activeTierIndex === 5) {
       if (isAbilityActive) return;
       setIsAbilityActive(true);
@@ -813,17 +814,17 @@ username && username.toUpperCase().replace(/\s/g, "").includes("(GHOUL)")
   />
 )}
 
-      {/* dunkleosteus Ability Layer */}
-{isAbilityActive && activeTierIndex === 4 && (
+      {/* dunkleosteus Ability Layer (Index 4) */}
+{isDunkAbilityActive && activeTierIndex === 4 && (
   <img
     src="/dunk-ability.png"
     alt="Dunkleosteus Ability"
     style={{
       position: 'absolute',
-      top: '-55px',
+      top: '-38px',
       left: '50%',
       transform: 'translateX(-50%)',
-      width: '140px',
+      width: '90px',
       height: 'auto',
       backgroundColor: 'transparent',
       background: 'transparent',
