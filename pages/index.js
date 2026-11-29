@@ -821,7 +821,7 @@ username && username.toUpperCase().replace(/\s/g, "").includes("(GHOUL)")
     alt="Dunkleosteus Ability"
     style={{
       position: 'absolute',
-      top: '-38px',
+      top: '-58px',
       left: '50%',
       transform: 'translateX(-50%)',
       width: '90px',
