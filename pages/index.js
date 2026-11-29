@@ -231,6 +231,7 @@ const detectTextColor = (targetString) => {
     if (cleanStr.includes("(PURPLE)")) return "#a855f7" 
     if (cleanStr.includes("(GREY)") || cleanStr.includes("(GRAY)")) return "#9ca3af" 
     if (cleanStr.includes("(BLACK)")) return "#000000" 
+    if (cleanStr.includes("(PINK)")) return "#FFC0CB"
 
     return "#FFFFFF" 
   } 
