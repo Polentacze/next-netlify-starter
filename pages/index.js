@@ -408,6 +408,15 @@ const handleKeyDown = (e) => {
       return;
     }
 
+    // dunkleosteus ability 4 apex
+if (activeTierIndex === 4) {
+  if (isAbilityActive) return;
+  setIsAbilityActive(true);
+  setBoostBars((prev) => Math.max(0, prev - 1));
+  setTimeout(() => { setIsAbilityActive(false); }, 5000);
+  return;
+}
+
     // apex 6 Ability (helicoprion buzzsaw)
     if (activeTierIndex === 5) {
       if (isAbilityActive) return;
@@ -801,6 +810,26 @@ username && username.toUpperCase().replace(/\s/g, "").includes("(GHOUL)")
     alt="Speed Surge Active" 
     style={{ position: 'absolute', top: '-65px', left: '50%', transform: 'translateX(-50%)', width: '60px', height: 'auto', background: 'transparent', pointerEvents: 'none' }} 
     onError={(e) => { e.target.src = "/prehistoric-skeleton.png" }} 
+  />
+)}
+
+      {/* dunkleosteus Ability Layer */}
+{isAbilityActive && activeTierIndex === 4 && (
+  <img
+    src="/dunk-ability.png"
+    alt="Dunkleosteus Ability"
+    style={{
+      position: 'absolute',
+      top: '-55px',
+      left: '50%',
+      transform: 'translateX(-50%)',
+      width: '140px',
+      height: 'auto',
+      backgroundColor: 'transparent',
+      background: 'transparent',
+      pointerEvents: 'none'
+    }}
+    onError={(e) => { e.target.src = "/prehistoric-skeleton.png"; }}
   />
 )}
 
